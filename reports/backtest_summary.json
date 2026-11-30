@@ -2,51 +2,51 @@
   "thresholds": [
     {
       "threshold": 5e-05,
-      "days": 256.3333333333333,
-      "net_pnl": -276.04075,
-      "funding_pnl": 136.45925,
-      "costs": 412.5,
-      "apr": -0.03930619262028609,
-      "max_drawdown": -0.027604075000000013,
-      "exposure_days_ratio": 0.9416342412451362,
-      "avg_slot_utilisation": 0.10360744763382468,
-      "trades": 275
+      "days": 263.3333333333333,
+      "net_pnl": -330.04080000000005,
+      "funding_pnl": 107.9592,
+      "costs": 438.0,
+      "apr": -0.045746161518987354,
+      "max_drawdown": -0.03300407999999971,
+      "exposure_days_ratio": 0.9431818181818182,
+      "avg_slot_utilisation": 0.08713472485768502,
+      "trades": 292
     },
     {
       "threshold": 0.0001,
-      "days": 256.3333333333333,
-      "net_pnl": -51.300549999999994,
-      "funding_pnl": 107.69945,
-      "costs": 159.0,
-      "apr": -0.007304824739921977,
-      "max_drawdown": -0.005130054999999993,
-      "exposure_days_ratio": 0.7821011673151751,
-      "avg_slot_utilisation": 0.060938712179984485,
-      "trades": 106
+      "days": 263.3333333333333,
+      "net_pnl": -83.18945000000001,
+      "funding_pnl": 80.31054999999999,
+      "costs": 163.5,
+      "apr": -0.011530689588607597,
+      "max_drawdown": -0.008318944999999986,
+      "exposure_days_ratio": 0.7840909090909091,
+      "avg_slot_utilisation": 0.04462998102466793,
+      "trades": 109
     },
     {
       "threshold": 0.0002,
-      "days": 256.3333333333333,
-      "net_pnl": -25.242749999999997,
-      "funding_pnl": 33.25724999999999,
-      "costs": 58.5,
-      "apr": -0.0035943837776332903,
-      "max_drawdown": -0.0033828249999998663,
-      "exposure_days_ratio": 0.29961089494163423,
-      "avg_slot_utilisation": 0.007214895267649341,
-      "trades": 39
+      "days": 263.3333333333333,
+      "net_pnl": -21.598900000000004,
+      "funding_pnl": 24.901099999999996,
+      "costs": 46.5,
+      "apr": -0.0029937715822784816,
+      "max_drawdown": -0.00301844000000001,
+      "exposure_days_ratio": 0.19318181818181818,
+      "avg_slot_utilisation": 0.004971537001897533,
+      "trades": 31
     }
   ],
   "walkforward_oos": {
     "threshold": NaN,
-    "days": 196.33333333333334,
-    "net_pnl": -47.53124999999999,
-    "funding_pnl": 57.46875000000002,
-    "costs": 105.0,
-    "apr": -0.008836454796264855,
-    "max_drawdown": -0.005611674999999923,
-    "exposure_days_ratio": 0.5431472081218274,
-    "avg_slot_utilisation": 0.03281407035175879,
-    "trades": 70
+    "days": 203.33333333333334,
+    "net_pnl": -61.89939999999999,
+    "funding_pnl": 44.60060000000001,
+    "costs": 106.5,
+    "apr": -0.011111449672131147,
+    "max_drawdown": -0.007048489999999947,
+    "exposure_days_ratio": 0.5,
+    "avg_slot_utilisation": 0.026477772349780167,
+    "trades": 71
   }
 }
