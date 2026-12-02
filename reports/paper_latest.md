@@ -1,33 +1,33 @@
 # Paper trading status
 
-Run #229 at 2026-12-01 15:55 UTC. Threshold 0.010% per funding interval, signal = mean of last 3 settled rates. Universe: BTCUSDT, ETHUSDT, SOLUSDT, SOXLUSDT, EVAAUSDT, DOGEUSDT, ZECUSDT, QQQUSDT, SOXSUSDT, SKHYUSDT.
+Run #230 at 2026-12-02 13:48 UTC. Threshold 0.010% per funding interval, signal = mean of last 3 settled rates. Universe: BTCUSDT, ETHUSDT, SOLUSDT, SOXLUSDT, DOGEUSDT, ZECUSDT, EVAAUSDT, QQQUSDT, SOXSUSDT, SKHYUSDT.
 
 | metric | value |
 |---|---|
-| equity | 9,878.09 USDT |
-| return since start | -1.22% (84.9 days) |
-| annualised | -5.24% |
-| realized (closed pairs) | -117.08 USDT |
-| funding received this run | 0.9708 USDT |
-| open pairs | 2 / 10 |
-| free cash | 7,882.92 USDT |
+| equity | 9,831.27 USDT |
+| return since start | -1.69% (85.8 days) |
+| annualised | -7.18% |
+| realized (closed pairs) | -168.73 USDT |
+| funding received this run | -1.4255 USDT |
+| open pairs | 0 / 10 |
+| free cash | 9,831.27 USDT |
 | skipped symbols | 0 |
 
 ## Positions & risk
 
 | symbol | held | action | signal | mark | spot | funding accrued | basis MTM | margin ratio | liq. price | liq. distance |
 |---|---|---|---|---|---|---|---|---|---|---|
-| EVAAUSDT | yes |  | 0.0490% | 15.1257 | 14.9265 | 1.1247 | -7.2817 | 1.45% | 20.2360 | 33.8% |
-| PIEVERSEUSDT | yes |  | 0.0343% | 3.0502 | 3.0518 | 3.0862 | -0.2597 | 0.36% | 7.2794 | 138.7% |
-| BTCUSDT | no |  | 0.0042% | 61,018.6000 | 61,028.5000 | - | - | - | - | - |
-| DOGEUSDT | no |  | -0.0030% | 0.0593 | 0.0594 | - | - | - | - | - |
-| ETHUSDT | no |  | 0.0022% | 1,701.0500 | 1,701.0000 | - | - | - | - | - |
-| QQQUSDT | no |  | 0.0000% | 667.6500 | 667.9800 | - | - | - | - | - |
-| SKHYUSDT | no | CLOSE | 0.0000% | 132.9900 | 132.9900 | - | - | - | - | - |
-| SOLUSDT | no |  | 0.0052% | 73.5700 | 73.5900 | - | - | - | - | - |
-| SOXLUSDT | no |  | 0.0000% | 43.8400 | 44.0400 | - | - | - | - | - |
-| SOXSUSDT | no |  | -0.0031% | 43.5300 | 43.5300 | - | - | - | - | - |
-| ZECUSDT | no |  | 0.0059% | 847.6700 | 848.8900 | - | - | - | - | - |
+| BTCUSDT | no |  | 0.0077% | 59,839.1000 | 59,862.4000 | - | - | - | - | - |
+| DOGEUSDT | no |  | -0.0040% | 0.0594 | 0.0595 | - | - | - | - | - |
+| ETHUSDT | no |  | 0.0053% | 1,679.3100 | 1,679.9800 | - | - | - | - | - |
+| EVAAUSDT | no | CLOSE | -0.0589% | 17.3393 | 16.2551 | - | - | - | - | - |
+| PIEVERSEUSDT | no | CLOSE | 0.0069% | 2.8808 | 2.8805 | - | - | - | - | - |
+| QQQUSDT | no |  | 0.0000% | 668.6100 | 668.6900 | - | - | - | - | - |
+| SKHYUSDT | no |  | 0.0000% | 132.5200 | 132.5300 | - | - | - | - | - |
+| SOLUSDT | no |  | -0.0010% | 72.4300 | 72.4400 | - | - | - | - | - |
+| SOXLUSDT | no |  | 0.0000% | 42.7800 | 42.7800 | - | - | - | - | - |
+| SOXSUSDT | no |  | 0.0000% | 44.1400 | 44.1300 | - | - | - | - | - |
+| ZECUSDT | no |  | 0.0037% | 804.7600 | 805.3100 | - | - | - | - | - |
 
 ![equity](paper_equity.png)
 
