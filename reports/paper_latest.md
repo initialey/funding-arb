@@ -1,12 +1,12 @@
 # Paper trading status
 
-Run #232 at 2026-12-04 13:25 UTC. Threshold 0.010% per funding interval, signal = mean of last 3 settled rates. Universe: BTCUSDT, ETHUSDT, SOLUSDT, ZECUSDT, SOXLUSDT, XRPUSDT, DOGEUSDT, SOXSUSDT, LTCUSDT, SKHYUSDT.
+Run #233 at 2026-12-04 23:10 UTC. Threshold 0.010% per funding interval, signal = mean of last 3 settled rates. Universe: BTCUSDT, ETHUSDT, SOLUSDT, ZECUSDT, XRPUSDT, SOXLUSDT, DOGEUSDT, SUIUSDT, NEARUSDT, LTCUSDT.
 
 | metric | value |
 |---|---|
 | equity | 9,831.27 USDT |
-| return since start | -1.69% (87.8 days) |
-| annualised | -7.01% |
+| return since start | -1.69% (88.2 days) |
+| annualised | -6.98% |
 | realized (closed pairs) | -168.73 USDT |
 | funding received this run | 0.0000 USDT |
 | open pairs | 0 / 10 |
@@ -17,16 +17,16 @@ Run #232 at 2026-12-04 13:25 UTC. Threshold 0.010% per funding interval, signal 
 
 | symbol | held | action | signal | mark | spot | funding accrued | basis MTM | margin ratio | liq. price | liq. distance |
 |---|---|---|---|---|---|---|---|---|---|---|
-| BTCUSDT | no |  | 0.0036% | 51,872.5000 | 51,885.0000 | - | - | - | - | - |
-| DOGEUSDT | no |  | 0.0055% | 0.0556 | 0.0556 | - | - | - | - | - |
-| ETHUSDT | no |  | 0.0023% | 1,574.7500 | 1,574.6600 | - | - | - | - | - |
-| LTCUSDT | no |  | 0.0053% | 39.1500 | 39.1800 | - | - | - | - | - |
-| SKHYUSDT | no |  | 0.0000% | 132.9900 | 132.9900 | - | - | - | - | - |
-| SOLUSDT | no |  | 0.0020% | 65.5800 | 65.5800 | - | - | - | - | - |
-| SOXLUSDT | no |  | 0.0026% | 40.8500 | 40.8600 | - | - | - | - | - |
-| SOXSUSDT | no |  | 0.0000% | 44.4800 | 44.5000 | - | - | - | - | - |
-| XRPUSDT | no |  | 0.0071% | 0.8217 | 0.8223 | - | - | - | - | - |
-| ZECUSDT | no |  | -0.0016% | 929.0300 | 928.9700 | - | - | - | - | - |
+| BTCUSDT | no |  | 0.0052% | 43,580.6700 | 43,403.6000 | - | - | - | - | - |
+| DOGEUSDT | no |  | 0.0035% | 0.0448 | 0.0447 | - | - | - | - | - |
+| ETHUSDT | no |  | 0.0039% | 1,363.9800 | 1,364.9800 | - | - | - | - | - |
+| LTCUSDT | no |  | 0.0005% | 31.7100 | 31.7000 | - | - | - | - | - |
+| NEARUSDT | no |  | -0.0020% | 2.7601 | 2.7610 | - | - | - | - | - |
+| SOLUSDT | no |  | 0.0077% | 54.0100 | 53.9500 | - | - | - | - | - |
+| SOXLUSDT | no |  | 0.0026% | 36.3700 | 36.3600 | - | - | - | - | - |
+| SUIUSDT | no |  | -0.0079% | 0.5138 | 0.5126 | - | - | - | - | - |
+| XRPUSDT | no |  | 0.0052% | 0.6714 | 0.6713 | - | - | - | - | - |
+| ZECUSDT | no |  | 0.0017% | 901.2000 | 899.3400 | - | - | - | - | - |
 
 ![equity](paper_equity.png)
 
