@@ -4,13 +4,13 @@
     "BTCUSDT",
     "ETHUSDT",
     "SOLUSDT",
-    "EVAAUSDT",
-    "SOXLUSDT",
-    "DOGEUSDT",
     "ZECUSDT",
-    "QQQUSDT",
-    "SKHYUSDT",
-    "SOXSUSDT"
+    "XRPUSDT",
+    "DOGEUSDT",
+    "PEPEUSDT",
+    "SOXLUSDT",
+    "NEARUSDT",
+    "LTCUSDT"
   ],
   "skipped": {}
 }
