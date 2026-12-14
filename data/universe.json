@@ -5,12 +5,12 @@
     "ETHUSDT",
     "SOLUSDT",
     "ZECUSDT",
-    "XRPUSDT",
-    "DOGEUSDT",
-    "PEPEUSDT",
     "SOXLUSDT",
+    "DOGEUSDT",
+    "XRPUSDT",
     "NEARUSDT",
-    "LTCUSDT"
+    "EWYUSDT",
+    "MUUSDT"
   ],
   "skipped": {}
 }
